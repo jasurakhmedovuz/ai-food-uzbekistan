@@ -212,7 +212,7 @@ with tab_about:
 **How it works.** The photo is decoded, converted to RGB, resized to 224×224 and normalised —
 exactly the same preprocessing used in training (`src/preprocessing.py`). Our CNN
 (`UzbekFoodNet`: stride-2 stem, 4 convolutional blocks with BatchNorm/ReLU/MaxPool/Dropout,
-global average pooling and a small classifier head) outputs 8 scores; softmax turns them into
+global average pooling and a small classifier head) outputs 7 scores; softmax turns them into
 probabilities. Grad-CAM highlights the image regions that pushed the model towards the
 predicted dish.
 
