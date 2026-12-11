@@ -17,7 +17,7 @@ order or seed changes every result.
 ## Git setup (each member, once)
 
 ```bash
-git clone https://github.com/<team>/uzbek-food-ai.git && cd uzbek-food-ai
+git clone https://github.com/jasurakhmedovuz/ai-food-uzbekistan.git && cd uzbek-food-ai
 git config user.name "Your Name"; git config user.email "you@example.com"   # your OWN GitHub email
 git checkout -b m1-data          # m2-preprocessing, m3-baselines, m4-model, m5-inference, m6-app
 ```
