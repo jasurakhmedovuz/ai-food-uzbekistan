@@ -1,0 +1,10 @@
+[project]
+name = "uzbek-food-ai"
+version = "1.0.0"
+description = "Recognising traditional Uzbek dishes with a CNN trained from scratch"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

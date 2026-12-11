@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data: images are NOT committed (too big, licences). Split CSVs + stats ARE committed.
+data/sources/*/*
+!data/sources/*/.gitkeep
+data/raw/
+data/processed/*
+!data/processed/cleaning_report.json
+data/splits/*.png
+
+# Models: per-experiment checkpoints stay local; only the selected model is committed
+models/*.pth
+!models/best_uzbek_food_model.pth
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
