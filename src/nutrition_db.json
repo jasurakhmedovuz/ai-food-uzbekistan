@@ -1,0 +1,150 @@
+{
+  "_meta": {
+    "description": "Dish information shown by the app. Keys must match src/common.py CLASSES.",
+    "disclaimer": "Calories and macros are rough per-100g estimates for typical home/restaurant recipes, compiled by the team from general nutrition references. They vary a lot with the amount of oil, meat fat and portion size. Not medical or dietary advice.",
+    "maintainer": "Member 5"
+  },
+  "plov": {
+    "name_en": "Plov",
+    "name_uz": "Osh (palov)",
+    "description_en": "Uzbekistan's national dish: rice cooked in a kazan with carrots, onions, lamb or beef and cumin, often topped with chickpeas, raisins or a whole garlic head.",
+    "description_uz": "O'zbek oshxonasining ramzi: guruch, sabzi, piyoz va go'sht qozonda zira bilan pishiriladi.",
+    "ingredients": [
+      "rice",
+      "yellow carrot",
+      "lamb or beef",
+      "onion",
+      "cottonseed or sunflower oil",
+      "cumin",
+      "garlic",
+      "chickpeas (optional)",
+      "raisins (optional)"
+    ],
+    "kcal_per_100g": 230,
+    "protein_g": 6.5,
+    "fat_g": 12.0,
+    "carbs_g": 24.0,
+    "typical_serving_g": 350
+  },
+  "samsa": {
+    "name_en": "Samsa",
+    "name_uz": "Somsa",
+    "description_en": "Flaky pastry baked on the wall of a tandir oven, filled with minced or diced lamb, onion and fat tail; also made with pumpkin or greens.",
+    "description_uz": "Tandirda yopilgan, ichiga go'sht va piyoz solingan qatlama xamirli pishiriq.",
+    "ingredients": [
+      "wheat flour dough",
+      "lamb or beef",
+      "onion",
+      "lamb tail fat",
+      "cumin",
+      "black pepper",
+      "sesame seeds"
+    ],
+    "kcal_per_100g": 330,
+    "protein_g": 10.0,
+    "fat_g": 20.0,
+    "carbs_g": 28.0,
+    "typical_serving_g": 150
+  },
+  "lagman": {
+    "name_en": "Lagman",
+    "name_uz": "Lag'mon",
+    "description_en": "Hand-pulled noodles served with a rich stew of meat, bell peppers, tomatoes, radish and garlic; served as soup or stir-fried (qovurma lag'mon).",
+    "description_uz": "Qo'lda cho'zilgan ugra, go'sht va sabzavotli quyuq sous bilan tortiladi.",
+    "ingredients": [
+      "hand-pulled wheat noodles",
+      "beef or lamb",
+      "bell pepper",
+      "tomato",
+      "onion",
+      "radish",
+      "garlic",
+      "oil"
+    ],
+    "kcal_per_100g": 150,
+    "protein_g": 7.0,
+    "fat_g": 6.0,
+    "carbs_g": 17.0,
+    "typical_serving_g": 450
+  },
+  "shashlik": {
+    "name_en": "Shashlik",
+    "name_uz": "Kabob (shashlik)",
+    "description_en": "Marinated pieces of lamb, beef or minced meat grilled on skewers over charcoal, served with raw onion and bread.",
+    "description_uz": "Ko'mir olovida sixda pishirilgan ziravorli go'sht bo'laklari, piyoz va non bilan tortiladi.",
+    "ingredients": [
+      "lamb or beef",
+      "lamb tail fat",
+      "onion",
+      "cumin",
+      "coriander",
+      "black pepper",
+      "salt"
+    ],
+    "kcal_per_100g": 260,
+    "protein_g": 18.0,
+    "fat_g": 20.0,
+    "carbs_g": 1.0,
+    "typical_serving_g": 200
+  },
+  "manti": {
+    "name_en": "Manti",
+    "name_uz": "Manti",
+    "description_en": "Large steamed dumplings filled with chopped lamb or beef, onion and fat (or pumpkin), usually served with sour cream or yogurt.",
+    "description_uz": "Bug'da pishirilgan, go'sht va piyoz solingan katta xamir taomi; qaymoq yoki qatiq bilan beriladi.",
+    "ingredients": [
+      "wheat flour dough",
+      "lamb or beef",
+      "onion",
+      "lamb tail fat",
+      "black pepper",
+      "cumin",
+      "pumpkin (optional)"
+    ],
+    "kcal_per_100g": 220,
+    "protein_g": 10.0,
+    "fat_g": 11.0,
+    "carbs_g": 20.0,
+    "typical_serving_g": 250
+  },
+  "shurpa": {
+    "name_en": "Shurpa",
+    "name_uz": "Sho'rva",
+    "description_en": "A clear, slow-simmered soup with large pieces of lamb on the bone, potatoes, carrots, onions and tomatoes, garnished with fresh herbs.",
+    "description_uz": "Go'sht, kartoshka, sabzi, piyoz va pomidordan sekin qaynatib tayyorlangan tiniq sho'rva.",
+    "ingredients": [
+      "lamb on the bone",
+      "potato",
+      "carrot",
+      "onion",
+      "tomato",
+      "bell pepper",
+      "chickpeas (optional)",
+      "dill and coriander"
+    ],
+    "kcal_per_100g": 85,
+    "protein_g": 5.0,
+    "fat_g": 5.0,
+    "carbs_g": 5.0,
+    "typical_serving_g": 400
+  },
+  "achichuk": {
+    "name_en": "Achichuk",
+    "name_uz": "Achchiq-chuchuk",
+    "description_en": "A fresh salad of thinly sliced tomatoes, onions and hot pepper with salt and basil, traditionally served alongside plov.",
+    "description_uz": "Pomidor, piyoz va achchiq qalampirdan tayyorlangan yengil salat; odatda osh bilan beriladi.",
+    "ingredients": [
+      "tomato",
+      "onion",
+      "hot pepper",
+      "salt",
+      "black pepper",
+      "basil (rayhon)"
+    ],
+    "kcal_per_100g": 25,
+    "protein_g": 1.0,
+    "fat_g": 0.3,
+    "carbs_g": 5.0,
+    "typical_serving_g": 150
+  }
+}
