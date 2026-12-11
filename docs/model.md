@@ -25,3 +25,4 @@ We use Global Average Pooling instead of Flatten because it needs far fewer para
 | Regularisation | light dropout | dropout + label smoothing | more dropout and weight decay |
 
 E2 is a simple starting point, E3 adds depth and training tricks, and E4 tests whether a bigger model with stronger regularisation separates similar dishes better (for example manti and samsa). We pick the winner by **validation macro-F1**. The test set is used only once, to report the final result.
+Code: src/model.py, src/train.py
