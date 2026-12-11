@@ -14,7 +14,7 @@ frozen test split.
 
 ```bash
 git clone https://github.com/jasurakhmedovuz/ai-food-uzbekistan.git
-cd  (по N.Michels):
+cd ai-food-uzbekistan/:
 python -m venv .venv
 # Windows: .venv\Scripts\activate      macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
@@ -96,7 +96,7 @@ into the slides by hand; copy them from these files.
 ## 5. Repository layout and ownership
 
 ```
- (по N.Michels):/
+ ai-food-uzbekistan/:/
 ├── src/
 │   ├── common.py            shared: paths, class list, seed, metrics, logging   (all, via PR)
 │   ├── data_collection.py   Member 1 — download-cafd / collect / split / stats
