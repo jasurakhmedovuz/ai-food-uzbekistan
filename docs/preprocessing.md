@@ -44,3 +44,27 @@ used for training and for the app (`get_eval_transform`), so preprocessing canno
 between training and the demo.
 
 **Figure:** `docs/figures/before_vs_after.png` shows examples before and after cleaning and augmentation.
+
+
+## Cleaning results
+
+Numbers from `data/processed/cleaning_report.json` (settings: dHash threshold 4, minimum short side 80 px).
+
+| Dish | Before cleaning | After cleaning | Removed |
+|---|---:|---:|---:|
+| achichuk | 295 | 294 | 1 |
+| lagman | 902 | 892 | 10 |
+| manti | 421 | 411 | 10 |
+| plov | 665 | 660 | 5 |
+| samsa | 764 | 743 | 21 |
+| shashlik | 1,520 | 1,491 | 29 |
+| shurpa | 396 | 387 | 9 |
+| **Total** | **4,963** | **4,878** | **85** |
+
+- **49** near-duplicates (dHash, Hamming distance ≤ 4)
+- **36** images that were too small (short side under 80 px)
+
+Most removals were in shashlik and samsa, the two largest classes, where the same photo was often
+saved more than once. Without this step, copies of one photo could end up in both train and test.
+
+![Before and after cleaning and augmentation](figures/before_vs_after.png)
