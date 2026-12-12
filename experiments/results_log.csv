@@ -1,0 +1,7 @@
+timestamp,exp_id,name,model_type,train_data,augmentation,epochs,params,train_time_s,val_accuracy,val_macro_f1,test_accuracy,test_macro_f1,inference_ms,device,notes
+2026-12-11T17:27:54,E0a_majority,Majority class,trivial,all train,none,,,,0.1718,0.0419,0.1718,0.0419,,cpu,always predicts 'lagman'
+2026-12-11T17:27:54,E0b_random,Random (class prior),trivial,all train,none,,,,0.1508,0.1350,0.1469,0.1452,,cpu,chance level ~ 1/7 for balanced classes
+2026-12-11T17:28:34,E1a_hog_logreg,HSV-hist + HOG + LogisticRegression,classical_ml,all train,none,,,11.0,0.7252,0.7261,0.6718,0.6679,9.28,cpu,hand-crafted features=1860d
+2026-12-11T17:29:12,E1b_hog_rf,HSV-hist + HOG + RandomForest,classical_ml,all train,none,,,33.1,0.7557,0.7588,0.7443,0.7485,93.43,cpu,hand-crafted features=1860d
+2026-12-11T17:32:05,E2_cnn2_noaug,"Custom 2-block CNN, no augmentation",cnn_own,cafd,none,14 (best 8),79655,161.6,0.7710,0.7723,0.7863,0.7853,6.06,cuda,lr=0.001 adam sched=none ls=0.0 wd=0.0
+2026-12-11T17:46:27,E3_cnn4_aug_sched,UzbekFoodNet 4-block + augmentation + OneCycle LR,cnn_own,cafd,standard,35 (best 33),1216295,857.4,0.8607,0.8666,0.8397,0.8464,5.16,cuda,lr=0.003 adamw sched=onecycle ls=0.1 wd=0.0005

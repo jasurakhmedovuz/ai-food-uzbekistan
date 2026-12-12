@@ -1,0 +1,66 @@
+{
+  "classes": [
+    "achichuk",
+    "lagman",
+    "manti",
+    "plov",
+    "samsa",
+    "shashlik",
+    "shurpa"
+  ],
+  "splits": {
+    "train": {
+      "total": 2444,
+      "per_class": {
+        "achichuk": 206,
+        "lagman": 420,
+        "manti": 287,
+        "plov": 420,
+        "samsa": 420,
+        "shashlik": 420,
+        "shurpa": 271
+      },
+      "per_source": {
+        "cafd": 2444
+      }
+    },
+    "val": {
+      "total": 524,
+      "per_class": {
+        "achichuk": 44,
+        "lagman": 90,
+        "manti": 62,
+        "plov": 90,
+        "samsa": 90,
+        "shashlik": 90,
+        "shurpa": 58
+      },
+      "per_source": {
+        "cafd": 524
+      }
+    },
+    "test": {
+      "total": 524,
+      "per_class": {
+        "achichuk": 44,
+        "lagman": 90,
+        "manti": 62,
+        "plov": 90,
+        "samsa": 90,
+        "shashlik": 90,
+        "shurpa": 58
+      },
+      "per_source": {
+        "cafd": 524
+      }
+    }
+  },
+  "image_size_sample": {
+    "n": 300,
+    "mean_w": 330.76666666666665,
+    "mean_h": 249.64,
+    "min_w": 96,
+    "min_h": 92
+  },
+  "imbalance_ratio_max_over_min": 2.0408163265306123
+}

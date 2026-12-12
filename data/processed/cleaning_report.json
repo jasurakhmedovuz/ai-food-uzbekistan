@@ -1,0 +1,20 @@
+{
+  "scanned": 4963,
+  "kept": 4878,
+  "removed": 85,
+  "removed_by_reason": {
+    "near_duplicate": 49,
+    "too_small": 36
+  },
+  "kept_per_class": {
+    "achichuk": 294,
+    "lagman": 892,
+    "manti": 411,
+    "plov": 660,
+    "samsa": 743,
+    "shashlik": 1491,
+    "shurpa": 387
+  },
+  "hash_threshold": 4,
+  "min_size": 80
+}
